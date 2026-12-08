@@ -17,13 +17,6 @@ npm run lint
 npm test         # 計算結果が前の版と同じかを確認する（wasm を Node で動かす。約 1.5 分）
 ```
 
-画面は sagisawa のポータルと同じダークテーマのトークン（`src/style.css`）。手牌は画面上部の台に常に表示する（T148 で下から上へ移した）。
+画面はダークテーマのトークン（`src/style.css`）で作っている。手牌は画面上部の台に常に表示する。
 
-## ラボで動かす（sagisawa）
-静的なファイルを nginx のコンテナ（`docker/nginx.conf`）で配信する。compose のプロジェクト名は `akochandaaaaa`、ポートは 3130。
-
-- 置き場所: ラボの `apps` の `/srv/akochandaaaaaa/`（このリポジトリ。master を読み取り専用のキーで pull する）
-- デプロイ: `scripts/deploy-lab.sh`（`git pull --ff-only origin master` → ビルド → 入れ替え → ヘルスチェック。通らなければ前のイメージにロールバックする）
-- bind 先は `.env` の `APP_BIND`（ラボは `10.44.135.10`。無ければ `deploy-lab.sh` が `.env.example` から作る。シークレットの値は無い）
-- ヘルスチェック: `GET /akochandaaaaa/api/health` → 200 `{"ok":true}`
-- 手元で確認する: `docker compose up -d --build` → `curl http://127.0.0.1:3130/akochandaaaaa/api/health`
+ビルドの成果物（`dist/`）は静的なファイルだけで、どのウェブサーバーからでも `/akochandaaaaa/` の下に置けば動く（サーバー側の処理は無い。盤面のログはブラウザの localStorage だけ）。

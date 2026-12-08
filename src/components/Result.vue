@@ -638,7 +638,7 @@ th[aria-sort="descending"] .th-btn {
 .cands tbody tr:hover {
   background: var(--surface-2);
 }
-/* 選んだ打牌の行（ポータルのナビの「いまいる場所」と同じ印） */
+/* 選んだ打牌の行（「いまいる場所」の印） */
 .cands tr.is-selected {
   background: var(--accent-soft);
   box-shadow: inset 3px 0 0 var(--accent);

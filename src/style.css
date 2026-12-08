@@ -1,8 +1,8 @@
 /*
- * 牌効率チェッカー — sagisawa のポータル（Muratam/sagisawa の portal/shared/styles/tokens.css）と同じ夜の計器盤。
+ * 牌効率チェッカー — 夜の計器盤のようなダークテーマ。
  * 暗い基調・細い罫線・アクセントは水面の青 1 色（現在の選択・ゲージ・押すボタン）。外部の CDN は使わない。
- * トークンの名前と値はポータルと同じ。画面を追加するときは、色・面・線・文字はここの変数だけを使う。
- *   面:   --bg（ページ）--bg-side（ポータルの左の欄。このアプリでは使わない）--surface（パネル）--surface-2（ホバー）--surface-3（溝・ゲージの地）
+ * 画面を追加するときは、色・面・線・文字はここの変数だけを使う。
+ *   面:   --bg（ページ）--bg-side（横の欄。このアプリでは使わない）--surface（パネル）--surface-2（ホバー）--surface-3（溝・ゲージの地）
  *   線:   --line --line-strong
  *   文字: --ink --ink-soft --ink-faint
  *   色:   --accent / --accent-soft、--ok、--warn、--bad / --bad-soft
@@ -82,7 +82,7 @@ img {
   user-select: none;
 }
 
-/* ---- パネル（ポータルの .block） ---- */
+/* ---- パネル ---- */
 .panel {
   min-width: 0;
   padding: 12px 16px 16px;
@@ -121,7 +121,7 @@ img {
   font-variant-numeric: tabular-nums;
 }
 
-/* ---- ボタン（ポータルの .wi-btn と送信のボタン） ---- */
+/* ---- ボタン ---- */
 .btn {
   display: inline-flex;
   align-items: center;
