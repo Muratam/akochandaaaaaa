@@ -14,7 +14,6 @@ npm ci
 npm run dev      # 開発用サーバー（http://localhost:5173/akochandaaaaa/）
 npm run build    # dist/ に出力（ベースパスは /akochandaaaaa/）
 npm run lint
-npm test         # 計算結果が前の版と同じかを確認する（wasm を Node で動かす。約 1.5 分）
 ```
 
 画面はダークテーマのトークン（`src/style.css`）で作っている。手牌は画面上部の台に常に表示する。
